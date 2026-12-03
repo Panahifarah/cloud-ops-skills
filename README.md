@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".claude-plugin/icon.png" alt="Cloud Ops Skills logo" width="160" height="160">
+</p>
+
 # Cloud Ops Skills
 
 Agent skills that let coding agents (Claude Code, Codex, Cursor and other clients that read `SKILL.md`) manage cloud infrastructure
