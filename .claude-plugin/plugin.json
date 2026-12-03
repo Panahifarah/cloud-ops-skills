@@ -1,0 +1,25 @@
+{
+  "name": "cloud-ops-skills",
+  "displayName": "Cloud Ops Skills",
+  "version": "0.1.0",
+  "description": "Agent skills for managing cloud infrastructure safely through provider MCP servers: CDN/DNS, compute, object storage, databases, logging, cost. Organised by capability with per-provider guides (first provider: ArvanCloud, unofficial).",
+  "author": {
+    "name": "Amir Husayn Panahifar",
+    "url": "https://github.com/Panahifarah"
+  },
+  "homepage": "https://github.com/Panahifarah/cloud-ops-skills",
+  "repository": "https://github.com/Panahifarah/cloud-ops-skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "cloud",
+    "infrastructure",
+    "devops",
+    "mcp",
+    "skills",
+    "cdn",
+    "dns",
+    "compute",
+    "object-storage",
+    "database"
+  ]
+}

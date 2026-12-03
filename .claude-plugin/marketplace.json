@@ -1,0 +1,21 @@
+{
+  "name": "cloud-ops-skills",
+  "owner": {
+    "name": "Amir Husayn Panahifar",
+    "url": "https://github.com/Panahifarah"
+  },
+  "metadata": {
+    "description": "Agent skills for safe cloud operations through provider MCP servers.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "cloud-ops-skills",
+      "source": "./",
+      "description": "Agent skills for managing cloud infrastructure safely through provider MCP servers: CDN/DNS, compute, object storage, databases, logging, cost. Organised by capability with per-provider guides (first provider: ArvanCloud, unofficial).",
+      "version": "0.1.0",
+      "license": "CC-BY-4.0",
+      "category": "cloud"
+    }
+  ]
+}
