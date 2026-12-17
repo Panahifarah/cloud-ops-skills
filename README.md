@@ -77,7 +77,7 @@ The skills are instructions only. They collect nothing and send nothing; the age
 
 ## Contributing
 New providers and fixes are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Changes: [CHANGELOG.md](CHANGELOG.md).
-Mirrors: [GitHub](https://github.com/Panahifarah/cloud-ops-skills), [Gitea](https://src.panahifar.ir/ahp/cloud-ops-skills).
+Source: [GitHub](https://github.com/Panahifarah/cloud-ops-skills).
 
 ## License
 [CC BY 4.0](LICENSE). © 2026 Amir Husayn Panahifar.
